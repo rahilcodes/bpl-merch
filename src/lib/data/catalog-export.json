@@ -1,0 +1,6127 @@
+[
+  {
+    "name": "BPL Founders Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "99",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Cream",
+        "code": "CR"
+      },
+      {
+        "name": "Black",
+        "code": "BK"
+      }
+    ],
+    "productId": "fd1b9b49-d89a-4804-9345-97ca93b1b839",
+    "slug": "bpl-founders-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-CR-PR-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-NV-2XL",
+        "size": "2XL",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-CR-XS",
+        "size": "XS",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-CR-S",
+        "size": "S",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-CR-M",
+        "size": "M",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-CR-L",
+        "size": "L",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-CR-XL",
+        "size": "XL",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-CR-2XL",
+        "size": "2XL",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-BK-XS",
+        "size": "XS",
+        "color": "Black",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-BK-S",
+        "size": "S",
+        "color": "Black",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-BK-M",
+        "size": "M",
+        "color": "Black",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-BK-L",
+        "size": "L",
+        "color": "Black",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-BK-XL",
+        "size": "XL",
+        "color": "Black",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-CR-PR-BK-2XL",
+        "size": "2XL",
+        "color": "Black",
+        "price": "99",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Long Sleeve Tee",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "129",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Cream",
+        "code": "CR"
+      },
+      {
+        "name": "Black",
+        "code": "BK"
+      }
+    ],
+    "productId": "1db8d377-54e9-46f3-895a-593da5fb036e",
+    "slug": "bpl-long-sleeve-tee",
+    "variants": [
+      {
+        "sku": "BPL-LS-CR-PR-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-NV-2XL",
+        "size": "2XL",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-CR-XS",
+        "size": "XS",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-CR-S",
+        "size": "S",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-CR-M",
+        "size": "M",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-CR-L",
+        "size": "L",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-CR-XL",
+        "size": "XL",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-CR-2XL",
+        "size": "2XL",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-BK-XS",
+        "size": "XS",
+        "color": "Black",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-BK-S",
+        "size": "S",
+        "color": "Black",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-BK-M",
+        "size": "M",
+        "color": "Black",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-BK-L",
+        "size": "L",
+        "color": "Black",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-BK-XL",
+        "size": "XL",
+        "color": "Black",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-CR-PR-BK-2XL",
+        "size": "2XL",
+        "color": "Black",
+        "price": "129",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Polo Shirt",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Cream",
+        "code": "CR"
+      },
+      {
+        "name": "Black",
+        "code": "BK"
+      }
+    ],
+    "productId": "b525d8f9-6ca6-4fcc-89ce-227875f74471",
+    "slug": "bpl-polo-shirt",
+    "variants": [
+      {
+        "sku": "BPL-PO-CR-PR-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-NV-2XL",
+        "size": "2XL",
+        "color": "Navy",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-CR-XS",
+        "size": "XS",
+        "color": "Cream",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-CR-S",
+        "size": "S",
+        "color": "Cream",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-CR-M",
+        "size": "M",
+        "color": "Cream",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-CR-L",
+        "size": "L",
+        "color": "Cream",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-CR-XL",
+        "size": "XL",
+        "color": "Cream",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-CR-2XL",
+        "size": "2XL",
+        "color": "Cream",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-BK-XS",
+        "size": "XS",
+        "color": "Black",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-BK-S",
+        "size": "S",
+        "color": "Black",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-BK-M",
+        "size": "M",
+        "color": "Black",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-BK-L",
+        "size": "L",
+        "color": "Black",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-BK-XL",
+        "size": "XL",
+        "color": "Black",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-CR-PR-BK-2XL",
+        "size": "2XL",
+        "color": "Black",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Lightweight Crewneck",
+    "category": "crewnecks",
+    "categoryCode": "CN",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "179",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Cream",
+        "code": "CR"
+      }
+    ],
+    "productId": "a164189d-0e6f-49c0-98bb-f155f8a200bf",
+    "slug": "bpl-lightweight-crewneck",
+    "variants": [
+      {
+        "sku": "BPL-CN-CR-PR-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-NV-2XL",
+        "size": "2XL",
+        "color": "Navy",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-CR-XS",
+        "size": "XS",
+        "color": "Cream",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-CR-S",
+        "size": "S",
+        "color": "Cream",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-CR-M",
+        "size": "M",
+        "color": "Cream",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-CR-L",
+        "size": "L",
+        "color": "Cream",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-CR-XL",
+        "size": "XL",
+        "color": "Cream",
+        "price": "179",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-CN-CR-PR-CR-2XL",
+        "size": "2XL",
+        "color": "Cream",
+        "price": "179",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "CR",
+    "typeCode": "SN",
+    "basePrice": "129",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Navy/Gold",
+        "code": "GD"
+      }
+    ],
+    "productId": "7be25b26-1a0f-46c8-a4dd-0d04508a2bdb",
+    "slug": "bpl-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-CR-SN-GD-OSFA",
+        "size": "OSFA",
+        "color": "Navy/Gold",
+        "price": "129",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Fitted Cap",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "CR",
+    "typeCode": "FT",
+    "basePrice": "189",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      }
+    ],
+    "productId": "ac682189-a37c-47a8-ab1d-4ec6e5fe3310",
+    "slug": "bpl-fitted-cap",
+    "variants": [
+      {
+        "sku": "BPL-C-CR-FT-NV-OSFA",
+        "size": "OSFA",
+        "color": "Navy",
+        "price": "189",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Dad Hat",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "CR",
+    "typeCode": "DD",
+    "basePrice": "99",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Cream",
+        "code": "CR"
+      }
+    ],
+    "productId": "d911164e-3dd5-4a9e-9735-b98c6f5cf721",
+    "slug": "bpl-dad-hat",
+    "variants": [
+      {
+        "sku": "BPL-C-CR-DD-CR-OSFA",
+        "size": "OSFA",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Joggers (Lightweight)",
+    "category": "bottoms",
+    "categoryCode": "BT",
+    "dropCode": "CR",
+    "typeCode": "JG",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Black",
+        "code": "BK"
+      }
+    ],
+    "productId": "c7f382bc-43da-4cb6-b3b1-885200f4fdfe",
+    "slug": "bpl-joggers-lightweight",
+    "variants": [
+      {
+        "sku": "BPL-BT-CR-JG-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-NV-2XL",
+        "size": "2XL",
+        "color": "Navy",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-BK-XS",
+        "size": "XS",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-BK-S",
+        "size": "S",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-BK-M",
+        "size": "M",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-BK-L",
+        "size": "L",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-BK-XL",
+        "size": "XL",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-JG-BK-2XL",
+        "size": "2XL",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Mesh Shorts",
+    "category": "bottoms",
+    "categoryCode": "BT",
+    "dropCode": "CR",
+    "typeCode": "SH",
+    "basePrice": "159",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Black",
+        "code": "BK"
+      }
+    ],
+    "productId": "4e4cf701-f6e8-458b-b29e-dc876457d252",
+    "slug": "bpl-mesh-shorts",
+    "variants": [
+      {
+        "sku": "BPL-BT-CR-SH-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-NV-2XL",
+        "size": "2XL",
+        "color": "Navy",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-BK-XS",
+        "size": "XS",
+        "color": "Black",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-BK-S",
+        "size": "S",
+        "color": "Black",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-BK-M",
+        "size": "M",
+        "color": "Black",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-BK-L",
+        "size": "L",
+        "color": "Black",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-BK-XL",
+        "size": "XL",
+        "color": "Black",
+        "price": "159",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-BT-CR-SH-BK-2XL",
+        "size": "2XL",
+        "color": "Black",
+        "price": "159",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's BPL Tee",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "99",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Cream",
+        "code": "CR"
+      }
+    ],
+    "productId": "4570207e-d313-476b-9483-dcb0a056a2a0",
+    "slug": "women-s-bpl-tee",
+    "variants": [
+      {
+        "sku": "BPL-W-CR-PR-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-XS",
+        "size": "XS",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-S",
+        "size": "S",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-M",
+        "size": "M",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-L",
+        "size": "L",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-XL",
+        "size": "XL",
+        "color": "Cream",
+        "price": "99",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's BPL Crop Tee",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "99",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      }
+    ],
+    "productId": "5a9778c4-0e29-46c0-aea4-efb2081e9b74",
+    "slug": "women-s-bpl-crop-tee",
+    "variants": [
+      {
+        "sku": "BPL-W-CR-PR-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "99",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's BPL Long Sleeve",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "129",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Cream",
+        "code": "CR"
+      }
+    ],
+    "productId": "4ad98c48-db20-4f59-b05b-87b0ea53eb38",
+    "slug": "women-s-bpl-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-W-CR-PR-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-XS",
+        "size": "XS",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-S",
+        "size": "S",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-M",
+        "size": "M",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-L",
+        "size": "L",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-CR-XL",
+        "size": "XL",
+        "color": "Cream",
+        "price": "129",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's BPL Polo",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "CR",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy/Gold",
+        "code": "GD"
+      }
+    ],
+    "productId": "bc752749-c6af-434f-94a5-a7868a90cf35",
+    "slug": "women-s-bpl-polo",
+    "variants": [
+      {
+        "sku": "BPL-W-CR-PR-GD-XS",
+        "size": "XS",
+        "color": "Navy/Gold",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-GD-S",
+        "size": "S",
+        "color": "Navy/Gold",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-GD-M",
+        "size": "M",
+        "color": "Navy/Gold",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-GD-L",
+        "size": "L",
+        "color": "Navy/Gold",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-PR-GD-XL",
+        "size": "XL",
+        "color": "Navy/Gold",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's BPL Curved Brim Cap",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "CR",
+    "typeCode": "DD",
+    "basePrice": "119",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      },
+      {
+        "name": "Cream",
+        "code": "CR"
+      }
+    ],
+    "productId": "413103d2-d350-458b-9877-5a14e8d8ac1a",
+    "slug": "women-s-bpl-curved-brim-cap",
+    "variants": [
+      {
+        "sku": "BPL-W-CR-DD-NV-OSFA",
+        "size": "OSFA",
+        "color": "Navy",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-CR-DD-CR-OSFA",
+        "size": "OSFA",
+        "color": "Cream",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's URGENTZ Team Jersey (Fitted Replica)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "1e722330-15f8-40a7-98e7-b1c90dc564ec",
+    "slug": "women-s-urgentz-team-jersey-fitted-replica",
+    "variants": [
+      {
+        "sku": "BPL-W-02-RP-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's URGENTZ Team Jersey (Sublimated)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "6d2b2ca1-87ca-4e81-86ab-e52d7335036a",
+    "slug": "women-s-urgentz-team-jersey-sublimated",
+    "variants": [
+      {
+        "sku": "BPL-W-02-SB-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Sunway Team Jersey (Fitted Replica)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "11056b32-2afb-4bb0-83d0-762bfdbeee7b",
+    "slug": "women-s-sunway-team-jersey-fitted-replica",
+    "variants": [
+      {
+        "sku": "BPL-W-02-RP-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Sunway Team Jersey (Sublimated)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "4a20f376-d941-4148-9bff-789a9b234f52",
+    "slug": "women-s-sunway-team-jersey-sublimated",
+    "variants": [
+      {
+        "sku": "BPL-W-02-SB-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Klang Ravens Team Jersey (Fitted Replica)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "2eebb639-0dd7-43d1-8de3-f355b55afc3e",
+    "slug": "women-s-klang-ravens-team-jersey-fitted-replica",
+    "variants": [
+      {
+        "sku": "BPL-W-02-RP-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Klang Ravens Team Jersey (Sublimated)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "98629a16-97ec-48fc-ad4f-5331131c6bbd",
+    "slug": "women-s-klang-ravens-team-jersey-sublimated",
+    "variants": [
+      {
+        "sku": "BPL-W-02-SB-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Raiders Baseball Club Team Jersey (Fitted Replica)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "746e1312-55da-4ca9-97cf-da573e0e49db",
+    "slug": "women-s-raiders-baseball-club-team-jersey-fitted-replica",
+    "variants": [
+      {
+        "sku": "BPL-W-02-RP-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Raiders Baseball Club Team Jersey (Sublimated)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "62b6e937-4e27-4d8e-8be7-4360b2734eb3",
+    "slug": "women-s-raiders-baseball-club-team-jersey-sublimated",
+    "variants": [
+      {
+        "sku": "BPL-W-02-SB-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's KL Dragons Team Jersey (Fitted Replica)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "bfcf9f6a-1bec-4c3f-ba91-fdbed13c46f5",
+    "slug": "women-s-kl-dragons-team-jersey-fitted-replica",
+    "variants": [
+      {
+        "sku": "BPL-W-02-RP-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's KL Dragons Team Jersey (Sublimated)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "d52d92a2-3698-47d0-9035-76fddd9600cc",
+    "slug": "women-s-kl-dragons-team-jersey-sublimated",
+    "variants": [
+      {
+        "sku": "BPL-W-02-SB-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Guardians Team Jersey (Fitted Replica)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "42133e60-bf6d-4b43-9f9a-048d7d5173aa",
+    "slug": "women-s-guardians-team-jersey-fitted-replica",
+    "variants": [
+      {
+        "sku": "BPL-W-02-RP-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Guardians Team Jersey (Sublimated)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "7422baff-7e0c-4cf2-b8af-cf4326244d72",
+    "slug": "women-s-guardians-team-jersey-sublimated",
+    "variants": [
+      {
+        "sku": "BPL-W-02-SB-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Pendekar Besbol Team Team Jersey (Fitted Replica)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "7330dcc5-df88-4573-90b0-0e41c79eefaa",
+    "slug": "women-s-pendekar-besbol-team-team-jersey-fitted-replica",
+    "variants": [
+      {
+        "sku": "BPL-W-02-RP-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-RP-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Women's Pendekar Besbol Team Team Jersey (Sublimated)",
+    "category": "womens",
+    "categoryCode": "W",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "51b2e7f5-16a3-4abf-8088-5c8b4de322d1",
+    "slug": "women-s-pendekar-besbol-team-team-jersey-sublimated",
+    "variants": [
+      {
+        "sku": "BPL-W-02-SB-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-W-02-SB-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "URGENTZ Team Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "204ef47e-b552-4b13-b501-9b8b49f313cd",
+    "slug": "urgentz-team-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-02-PR-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-URG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "URGENTZ Team Long Sleeve",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "0be97496-f7c9-47d7-8a1f-16851ac35a69",
+    "slug": "urgentz-team-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-LS-02-PR-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-URG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "URGENTZ Team Polo",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "169",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "4c4f4e94-9ca6-4465-9684-e32d63d6b96a",
+    "slug": "urgentz-team-polo",
+    "variants": [
+      {
+        "sku": "BPL-PO-02-PR-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-URG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "URGENTZ Team Sublimated Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "547ed036-1343-4477-ac93-ea4942a90c5d",
+    "slug": "urgentz-team-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-SB-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-URG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "URGENTZ Team Replica Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "9f40a2dd-5c9b-47ce-9bd6-5d83ae95d1be",
+    "slug": "urgentz-team-replica-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-RP-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-URG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "URGENTZ Team Authentic Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "AU",
+    "basePrice": "499",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "isPersonalizable": true,
+    "productId": "6ef42b93-574b-4005-bed2-2a4bad5d2a7c",
+    "slug": "urgentz-team-authentic-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-AU-URG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-URG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-URG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-URG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-URG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-URG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "URGENTZ Team Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "02",
+    "typeCode": "SN",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "teamVariant": "URG",
+    "teamSlug": "urgentz",
+    "productId": "3ab1a8c8-c921-4b82-98f7-83a657d80369",
+    "slug": "urgentz-team-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-02-SN-URG-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Sunway Team Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "9ab4baa7-2aab-46bb-8a94-ed493e8501c3",
+    "slug": "sunway-team-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-02-PR-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-CUB-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Sunway Team Long Sleeve",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "2ff3226d-81e0-4044-be44-0936f6f470d6",
+    "slug": "sunway-team-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-LS-02-PR-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-CUB-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Sunway Team Polo",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "169",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "57ca09f2-f46f-4979-bdbf-ae6ebfbfe8d5",
+    "slug": "sunway-team-polo",
+    "variants": [
+      {
+        "sku": "BPL-PO-02-PR-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-CUB-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Sunway Team Sublimated Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "42d0eb0e-4fce-4b1d-911b-b664d18d4e80",
+    "slug": "sunway-team-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-SB-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-CUB-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Sunway Team Replica Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "4e035a28-3460-4da1-bbb6-a406ed68e6ec",
+    "slug": "sunway-team-replica-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-RP-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-CUB-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Sunway Team Authentic Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "AU",
+    "basePrice": "499",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "isPersonalizable": true,
+    "productId": "163025a9-1c67-43ef-a2fb-289be7a35f19",
+    "slug": "sunway-team-authentic-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-AU-CUB-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-CUB-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-CUB-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-CUB-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-CUB-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-CUB-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Sunway Team Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "02",
+    "typeCode": "SN",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "teamVariant": "CUB",
+    "teamSlug": "sunway",
+    "productId": "343dfe68-c211-428c-b3f4-c107a507b581",
+    "slug": "sunway-team-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-02-SN-CUB-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Klang Ravens Team Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "b6c9b120-f8a2-44a5-8193-8fe9cca14f17",
+    "slug": "klang-ravens-team-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-02-PR-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAV-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Klang Ravens Team Long Sleeve",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "0bba6553-39da-4bab-b69d-22b567a957d6",
+    "slug": "klang-ravens-team-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-LS-02-PR-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAV-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Klang Ravens Team Polo",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "169",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "cb169b17-d079-4c26-88af-a9172e50cfc0",
+    "slug": "klang-ravens-team-polo",
+    "variants": [
+      {
+        "sku": "BPL-PO-02-PR-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAV-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Klang Ravens Team Sublimated Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "aa229991-1f1a-483a-a37d-ab9db8b4ed4e",
+    "slug": "klang-ravens-team-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-SB-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAV-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Klang Ravens Team Replica Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "acd1ae06-30fe-44dd-a037-eecfb521fc88",
+    "slug": "klang-ravens-team-replica-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-RP-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAV-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Klang Ravens Team Authentic Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "AU",
+    "basePrice": "499",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "isPersonalizable": true,
+    "productId": "11ec021a-1f90-4399-b4bf-f4c40276db1f",
+    "slug": "klang-ravens-team-authentic-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-AU-RAV-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAV-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAV-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAV-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAV-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAV-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Klang Ravens Team Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "02",
+    "typeCode": "SN",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "teamVariant": "RAV",
+    "teamSlug": "klang-ravens",
+    "productId": "317dcad8-6adb-4721-87d6-10aaf4a4fcbc",
+    "slug": "klang-ravens-team-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-02-SN-RAV-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Raiders Baseball Club Team Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "8546901a-b13b-494f-8956-41bc2749130f",
+    "slug": "raiders-baseball-club-team-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-02-PR-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-RAI-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Raiders Baseball Club Team Long Sleeve",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "80d2d0e9-8f48-4e69-ad48-7af853dc08be",
+    "slug": "raiders-baseball-club-team-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-LS-02-PR-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-RAI-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Raiders Baseball Club Team Polo",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "169",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "612879af-131c-4284-875a-0fdf1a014a52",
+    "slug": "raiders-baseball-club-team-polo",
+    "variants": [
+      {
+        "sku": "BPL-PO-02-PR-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-RAI-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Raiders Baseball Club Team Sublimated Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "9a7d1b1d-2455-4c74-a012-20a698955193",
+    "slug": "raiders-baseball-club-team-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-SB-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-RAI-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Raiders Baseball Club Team Replica Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "48df58b0-8f3a-481b-af8d-7108aed15c32",
+    "slug": "raiders-baseball-club-team-replica-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-RP-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-RAI-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Raiders Baseball Club Team Authentic Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "AU",
+    "basePrice": "499",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "isPersonalizable": true,
+    "productId": "defd8739-94f8-4e83-961e-ef339db78f0f",
+    "slug": "raiders-baseball-club-team-authentic-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-AU-RAI-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAI-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAI-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAI-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAI-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-RAI-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Raiders Baseball Club Team Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "02",
+    "typeCode": "SN",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "teamVariant": "RAI",
+    "teamSlug": "raiders-bc",
+    "productId": "bef23dc0-6c3c-4825-ae6c-97748f8db21d",
+    "slug": "raiders-baseball-club-team-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-02-SN-RAI-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "KL Dragons Team Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "d67a5c2e-b1b1-4296-98f6-ac606bef7d25",
+    "slug": "kl-dragons-team-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-02-PR-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-DRG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "KL Dragons Team Long Sleeve",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "c3fe7e98-18ad-4e7d-b324-c6c959db842f",
+    "slug": "kl-dragons-team-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-LS-02-PR-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-DRG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "KL Dragons Team Polo",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "169",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "afee010f-f13b-4c31-aaef-f4bff6230e89",
+    "slug": "kl-dragons-team-polo",
+    "variants": [
+      {
+        "sku": "BPL-PO-02-PR-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-DRG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "KL Dragons Team Sublimated Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "dc7fce8b-277b-4166-b385-527e04db2cd7",
+    "slug": "kl-dragons-team-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-SB-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-DRG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "KL Dragons Team Replica Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "aaa66399-8ced-41f5-ae9b-7cd9631ce9d0",
+    "slug": "kl-dragons-team-replica-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-RP-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-DRG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "KL Dragons Team Authentic Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "AU",
+    "basePrice": "499",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "isPersonalizable": true,
+    "productId": "649376f4-5ad6-444d-8fad-85a426232daf",
+    "slug": "kl-dragons-team-authentic-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-AU-DRG-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-DRG-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-DRG-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-DRG-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-DRG-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-DRG-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "KL Dragons Team Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "02",
+    "typeCode": "SN",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "teamVariant": "DRG",
+    "teamSlug": "kl-dragons",
+    "productId": "f3687130-d9df-4796-b868-fb9d198fb947",
+    "slug": "kl-dragons-team-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-02-SN-DRG-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Guardians Team Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "43b9f01e-7aed-4fd0-a982-1b33e2ba8c3c",
+    "slug": "guardians-team-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-02-PR-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-GRD-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Guardians Team Long Sleeve",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "1a298dd7-5a02-4b43-b46c-3ebdc6abb0e8",
+    "slug": "guardians-team-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-LS-02-PR-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-GRD-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Guardians Team Polo",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "169",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "70921c9b-5895-445f-a710-d0d6f89cba70",
+    "slug": "guardians-team-polo",
+    "variants": [
+      {
+        "sku": "BPL-PO-02-PR-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-GRD-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Guardians Team Sublimated Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "4433583e-1618-4f56-a82f-9416494bd249",
+    "slug": "guardians-team-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-SB-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-GRD-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Guardians Team Replica Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "cdaf618a-c717-472d-983d-428296397868",
+    "slug": "guardians-team-replica-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-RP-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-GRD-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Guardians Team Authentic Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "AU",
+    "basePrice": "499",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "isPersonalizable": true,
+    "productId": "65fbcb79-ff0a-4de7-8697-07cc53cfcd34",
+    "slug": "guardians-team-authentic-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-AU-GRD-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-GRD-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-GRD-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-GRD-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-GRD-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-GRD-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Guardians Team Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "02",
+    "typeCode": "SN",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "teamVariant": "GRD",
+    "teamSlug": "guardians",
+    "productId": "3b5e126d-a98d-404f-bb2f-764d9914df4c",
+    "slug": "guardians-team-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-02-SN-GRD-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Pendekar Besbol Team Team Tee",
+    "category": "tees",
+    "categoryCode": "T",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "9be2a479-495a-42f5-bbaf-b268e056bedd",
+    "slug": "pendekar-besbol-team-team-tee",
+    "variants": [
+      {
+        "sku": "BPL-T-02-PR-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-T-02-PR-PEN-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Pendekar Besbol Team Team Long Sleeve",
+    "category": "long-sleeves",
+    "categoryCode": "LS",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "aaff5634-90b8-4d32-8a74-7d51520635ad",
+    "slug": "pendekar-besbol-team-team-long-sleeve",
+    "variants": [
+      {
+        "sku": "BPL-LS-02-PR-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-LS-02-PR-PEN-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Pendekar Besbol Team Team Polo",
+    "category": "polos",
+    "categoryCode": "PO",
+    "dropCode": "02",
+    "typeCode": "PR",
+    "basePrice": "169",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "cc2b744e-72a7-4be8-a6f4-5f9ed454b554",
+    "slug": "pendekar-besbol-team-team-polo",
+    "variants": [
+      {
+        "sku": "BPL-PO-02-PR-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-PO-02-PR-PEN-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "169",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Pendekar Besbol Team Team Sublimated Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "SB",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "4565845d-cae6-4751-9f54-76dd3bda06b3",
+    "slug": "pendekar-besbol-team-team-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-SB-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-SB-PEN-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Pendekar Besbol Team Team Replica Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "RP",
+    "basePrice": "299",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "758abf93-78e7-47e2-9c12-667a1e1c01ac",
+    "slug": "pendekar-besbol-team-team-replica-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-RP-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-RP-PEN-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Pendekar Besbol Team Team Authentic Jersey",
+    "category": "jerseys",
+    "categoryCode": "J",
+    "dropCode": "02",
+    "typeCode": "AU",
+    "basePrice": "499",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "isPersonalizable": true,
+    "productId": "a29d06c7-c1cc-43a3-b92f-12d93bb23f9f",
+    "slug": "pendekar-besbol-team-team-authentic-jersey",
+    "variants": [
+      {
+        "sku": "BPL-J-02-AU-PEN-XS",
+        "size": "XS",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-PEN-S",
+        "size": "S",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-PEN-M",
+        "size": "M",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-PEN-L",
+        "size": "L",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-PEN-XL",
+        "size": "XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      },
+      {
+        "sku": "BPL-J-02-AU-PEN-2XL",
+        "size": "2XL",
+        "color": "Standard",
+        "price": "579",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Pendekar Besbol Team Team Snapback",
+    "category": "caps",
+    "categoryCode": "C",
+    "dropCode": "02",
+    "typeCode": "SN",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "teamVariant": "PEN",
+    "teamSlug": "pendekar-besbol",
+    "productId": "681144ae-37bb-4f22-a813-d31d73422cef",
+    "slug": "pendekar-besbol-team-team-snapback",
+    "variants": [
+      {
+        "sku": "BPL-C-02-SN-PEN-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Padang 2.0L Thermos - Navy",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "299",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      }
+    ],
+    "productId": "fc7c9f3a-91fa-410a-8007-bf6e602ead8e",
+    "slug": "bpl-padang-2-0l-thermos-navy",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-NV-OSFA",
+        "size": "OSFA",
+        "color": "Navy",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Padang 2.0L Thermos - Cream",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "299",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Cream",
+        "code": "CR"
+      }
+    ],
+    "productId": "5851fcc1-d91a-4a83-aed8-bfd98ca6f281",
+    "slug": "bpl-padang-2-0l-thermos-cream",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-CR-OSFA",
+        "size": "OSFA",
+        "color": "Cream",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Padang 2.0L Thermos - Black/Gold",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "299",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Black/Gold",
+        "code": "GD"
+      }
+    ],
+    "productId": "d73b29d7-2a3e-4529-9576-74df6fbadafe",
+    "slug": "bpl-padang-2-0l-thermos-black-gold",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-GD-OSFA",
+        "size": "OSFA",
+        "color": "Black/Gold",
+        "price": "299",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Wristband Pack (2pc)",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "49",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "NV"
+      }
+    ],
+    "productId": "8896e079-82fb-4df8-9fe5-cdc61d2e5b08",
+    "slug": "bpl-wristband-pack-2pc",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-NV-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "49",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Crew Socks (3-pack)",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "79",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "WH"
+      }
+    ],
+    "productId": "1cfa041d-c9fb-4c0a-8cf1-41227ec0c247",
+    "slug": "bpl-crew-socks-3-pack",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-WH-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "79",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Woven Lanyard",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "39",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "NV"
+      }
+    ],
+    "productId": "85cc8db8-c7b3-40eb-9d8a-7f18ad6d0e17",
+    "slug": "bpl-woven-lanyard",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-NV-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "39",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Premium Tote Bag - Canvas Cream",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "119",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Cream",
+        "code": "CR"
+      }
+    ],
+    "productId": "0785e98e-334f-4edd-85a8-222e2fb9e932",
+    "slug": "bpl-premium-tote-bag-canvas-cream",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-CR-OSFA",
+        "size": "OSFA",
+        "color": "Cream",
+        "price": "119",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Pin Set (3-pin)",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "49",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "GD"
+      }
+    ],
+    "productId": "4dc5c6cc-ec28-41f3-9c8d-eea27af9215d",
+    "slug": "bpl-pin-set-3-pin",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-GD-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "49",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Patch Pack (4 iron-on patches)",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "59",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "GD"
+      }
+    ],
+    "productId": "f1be74a3-dddf-4d7a-94af-f47ff006914f",
+    "slug": "bpl-patch-pack-4-iron-on-patches",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-GD-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "59",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Sticker Pack (Set of 8)",
+    "category": "accessories",
+    "categoryCode": "A",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "29",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "NV"
+      }
+    ],
+    "productId": "b2de5c58-ba5e-4d20-9d3f-523b4ca1afec",
+    "slug": "bpl-sticker-pack-set-of-8",
+    "variants": [
+      {
+        "sku": "BPL-A-03-PR-NV-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "29",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Bat Bag (Rolling)",
+    "category": "pro-gear",
+    "categoryCode": "L",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "449",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "BK"
+      }
+    ],
+    "productId": "0a277be7-f391-45b6-8f85-1fed55277561",
+    "slug": "bpl-bat-bag-rolling",
+    "variants": [
+      {
+        "sku": "BPL-L-03-PR-BK-OSFA",
+        "size": "OSFA",
+        "color": "Black",
+        "price": "449",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Glove - Left-Hand 11.5\"",
+    "category": "pro-gear",
+    "categoryCode": "L",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "599",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "LH 11.5",
+        "code": "LH1"
+      }
+    ],
+    "productId": "aa48786e-d9cf-4f67-bc31-4e6b5d0caad2",
+    "slug": "bpl-glove-left-hand-11-5",
+    "variants": [
+      {
+        "sku": "BPL-L-03-PR-LH1-OSFA",
+        "size": "OSFA",
+        "color": "LH 11.5",
+        "price": "599",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Glove - Left-Hand 12\"",
+    "category": "pro-gear",
+    "categoryCode": "L",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "599",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "LH 12",
+        "code": "LH2"
+      }
+    ],
+    "productId": "79fc4594-8880-4205-8fbd-7f5196fb43d9",
+    "slug": "bpl-glove-left-hand-12",
+    "variants": [
+      {
+        "sku": "BPL-L-03-PR-LH2-OSFA",
+        "size": "OSFA",
+        "color": "LH 12",
+        "price": "599",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Glove - Right-Hand 11.5\"",
+    "category": "pro-gear",
+    "categoryCode": "L",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "599",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "RH 11.5",
+        "code": "RH1"
+      }
+    ],
+    "productId": "321003d8-f9e5-4004-88f0-fdf4a971d904",
+    "slug": "bpl-glove-right-hand-11-5",
+    "variants": [
+      {
+        "sku": "BPL-L-03-PR-RH1-OSFA",
+        "size": "OSFA",
+        "color": "RH 11.5",
+        "price": "599",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "BPL Glove - Right-Hand 12\"",
+    "category": "pro-gear",
+    "categoryCode": "L",
+    "dropCode": "03",
+    "typeCode": "PR",
+    "basePrice": "599",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "RH 12",
+        "code": "RH2"
+      }
+    ],
+    "productId": "18b32e17-8692-43ff-8752-b584cab4f2dc",
+    "slug": "bpl-glove-right-hand-12",
+    "variants": [
+      {
+        "sku": "BPL-L-03-PR-RH2-OSFA",
+        "size": "OSFA",
+        "color": "RH 12",
+        "price": "599",
+        "stockQuantity": 200
+      }
+    ]
+  },
+  {
+    "name": "Champions Crewneck (Lightweight)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "04",
+    "typeCode": "PR",
+    "basePrice": "349",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "code": "GD"
+      }
+    ],
+    "isLimited": true,
+    "productId": "3f52a80b-0a9b-43c5-b628-8fd9e4af023d",
+    "slug": "champions-crewneck-lightweight",
+    "variants": [
+      {
+        "sku": "BPL-LE-04-PR-GD-XS",
+        "size": "XS",
+        "color": "Gold",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-GD-S",
+        "size": "S",
+        "color": "Gold",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-GD-M",
+        "size": "M",
+        "color": "Gold",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-GD-L",
+        "size": "L",
+        "color": "Gold",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-GD-XL",
+        "size": "XL",
+        "color": "Gold",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-GD-2XL",
+        "size": "2XL",
+        "color": "Gold",
+        "price": "349",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Champions Long Sleeve Tee (Numbered)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "04",
+    "typeCode": "PR",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "code": "BK"
+      }
+    ],
+    "isLimited": true,
+    "productId": "f456342e-da27-4f21-bfc2-833ae8910bad",
+    "slug": "champions-long-sleeve-tee-numbered",
+    "variants": [
+      {
+        "sku": "BPL-LE-04-PR-BK-XS",
+        "size": "XS",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-BK-S",
+        "size": "S",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-BK-M",
+        "size": "M",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-BK-L",
+        "size": "L",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-BK-XL",
+        "size": "XL",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-BK-2XL",
+        "size": "2XL",
+        "color": "Black",
+        "price": "199",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Champions Ring Pendant (Replica)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "04",
+    "typeCode": "PR",
+    "basePrice": "199",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "code": "GD"
+      }
+    ],
+    "isLimited": true,
+    "productId": "06350df7-5f28-4f13-bca3-0ba62634ec74",
+    "slug": "champions-ring-pendant-replica",
+    "variants": [
+      {
+        "sku": "BPL-LE-04-PR-GD-OSFA",
+        "size": "OSFA",
+        "color": "Gold",
+        "price": "199",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Champions Tee (Numbered 001–500)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "04",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "code": "WH"
+      }
+    ],
+    "isLimited": true,
+    "productId": "e360e44a-7900-412f-aba2-23f99b75543e",
+    "slug": "champions-tee-numbered-001-500",
+    "variants": [
+      {
+        "sku": "BPL-LE-04-PR-WH-XS",
+        "size": "XS",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-WH-S",
+        "size": "S",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-WH-M",
+        "size": "M",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-WH-L",
+        "size": "L",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-WH-XL",
+        "size": "XL",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-04-PR-WH-2XL",
+        "size": "2XL",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Merdeka Edition Sublimated Jersey",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "05",
+    "typeCode": "SB",
+    "basePrice": "349",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Merdeka",
+        "code": "MD"
+      }
+    ],
+    "isLimited": true,
+    "productId": "54152080-cb8d-4aac-87bd-739f897071d1",
+    "slug": "merdeka-edition-sublimated-jersey",
+    "variants": [
+      {
+        "sku": "BPL-LE-05-SB-MD-XS",
+        "size": "XS",
+        "color": "Merdeka",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-SB-MD-S",
+        "size": "S",
+        "color": "Merdeka",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-SB-MD-M",
+        "size": "M",
+        "color": "Merdeka",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-SB-MD-L",
+        "size": "L",
+        "color": "Merdeka",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-SB-MD-XL",
+        "size": "XL",
+        "color": "Merdeka",
+        "price": "349",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-SB-MD-2XL",
+        "size": "2XL",
+        "color": "Merdeka",
+        "price": "349",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Merdeka Cap (Limited)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "05",
+    "typeCode": "SN",
+    "basePrice": "179",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Merdeka",
+        "code": "MD"
+      }
+    ],
+    "isLimited": true,
+    "productId": "89ab719b-87d7-4e84-a978-3e459379e079",
+    "slug": "merdeka-cap-limited",
+    "variants": [
+      {
+        "sku": "BPL-LE-05-SN-MD-OSFA",
+        "size": "OSFA",
+        "color": "Merdeka",
+        "price": "179",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Merdeka \"Malaysia Boleh\" Tee",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "05",
+    "typeCode": "PR",
+    "basePrice": "129",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "code": "YL"
+      }
+    ],
+    "isLimited": true,
+    "productId": "19fc3cd2-9c8a-49e6-bdcc-3dea2cf0546e",
+    "slug": "merdeka-malaysia-boleh-tee",
+    "variants": [
+      {
+        "sku": "BPL-LE-05-PR-YL-XS",
+        "size": "XS",
+        "color": "Yellow",
+        "price": "129",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-YL-S",
+        "size": "S",
+        "color": "Yellow",
+        "price": "129",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-YL-M",
+        "size": "M",
+        "color": "Yellow",
+        "price": "129",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-YL-L",
+        "size": "L",
+        "color": "Yellow",
+        "price": "129",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-YL-XL",
+        "size": "XL",
+        "color": "Yellow",
+        "price": "129",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-YL-2XL",
+        "size": "2XL",
+        "color": "Yellow",
+        "price": "129",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Merdeka Polo (Limited)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "05",
+    "typeCode": "PR",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "code": "BL"
+      }
+    ],
+    "isLimited": true,
+    "productId": "ef23b7ce-4bef-4b11-be81-46634cb9da6f",
+    "slug": "merdeka-polo-limited",
+    "variants": [
+      {
+        "sku": "BPL-LE-05-PR-BL-XS",
+        "size": "XS",
+        "color": "Blue",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-BL-S",
+        "size": "S",
+        "color": "Blue",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-BL-M",
+        "size": "M",
+        "color": "Blue",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-BL-L",
+        "size": "L",
+        "color": "Blue",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-BL-XL",
+        "size": "XL",
+        "color": "Blue",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-05-PR-BL-2XL",
+        "size": "2XL",
+        "color": "Blue",
+        "price": "199",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "BPL x MOZAC Lightweight Crewneck",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "06",
+    "typeCode": "CN",
+    "basePrice": "289",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "code": "NV"
+      }
+    ],
+    "isLimited": true,
+    "productId": "678d3042-95b9-47f5-9425-50347f047ab0",
+    "slug": "bpl-x-mozac-lightweight-crewneck",
+    "variants": [
+      {
+        "sku": "BPL-LE-06-CN-NV-XS",
+        "size": "XS",
+        "color": "Navy",
+        "price": "289",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-CN-NV-S",
+        "size": "S",
+        "color": "Navy",
+        "price": "289",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-CN-NV-M",
+        "size": "M",
+        "color": "Navy",
+        "price": "289",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-CN-NV-L",
+        "size": "L",
+        "color": "Navy",
+        "price": "289",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-CN-NV-XL",
+        "size": "XL",
+        "color": "Navy",
+        "price": "289",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-CN-NV-2XL",
+        "size": "2XL",
+        "color": "Navy",
+        "price": "289",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "BPL x MOZAC Cap (50/50 Split)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "06",
+    "typeCode": "SN",
+    "basePrice": "179",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Split",
+        "code": "SP"
+      }
+    ],
+    "isLimited": true,
+    "productId": "9b0dcda9-acf1-4a60-8b9a-9b11c354c272",
+    "slug": "bpl-x-mozac-cap-50-50-split",
+    "variants": [
+      {
+        "sku": "BPL-LE-06-SN-SP-OSFA",
+        "size": "OSFA",
+        "color": "Split",
+        "price": "179",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "BPL x MOZAC Tee",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "06",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "code": "WH"
+      }
+    ],
+    "isLimited": true,
+    "productId": "8452700a-8878-48c3-b4e9-2b079e50fe01",
+    "slug": "bpl-x-mozac-tee",
+    "variants": [
+      {
+        "sku": "BPL-LE-06-PR-WH-XS",
+        "size": "XS",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PR-WH-S",
+        "size": "S",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PR-WH-M",
+        "size": "M",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PR-WH-L",
+        "size": "L",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PR-WH-XL",
+        "size": "XL",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PR-WH-2XL",
+        "size": "2XL",
+        "color": "White",
+        "price": "149",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "BPL x MOZAC Polo (Limited)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "06",
+    "typeCode": "PO",
+    "basePrice": "199",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "code": "RD"
+      }
+    ],
+    "isLimited": true,
+    "productId": "3b25129a-5d1d-4401-926e-e34ee2e9e124",
+    "slug": "bpl-x-mozac-polo-limited",
+    "variants": [
+      {
+        "sku": "BPL-LE-06-PO-RD-XS",
+        "size": "XS",
+        "color": "Red",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PO-RD-S",
+        "size": "S",
+        "color": "Red",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PO-RD-M",
+        "size": "M",
+        "color": "Red",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PO-RD-L",
+        "size": "L",
+        "color": "Red",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PO-RD-XL",
+        "size": "XL",
+        "color": "Red",
+        "price": "199",
+        "stockQuantity": 50
+      },
+      {
+        "sku": "BPL-LE-06-PO-RD-2XL",
+        "size": "2XL",
+        "color": "Red",
+        "price": "199",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Founding Season Trading Cards",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "07",
+    "typeCode": "PR",
+    "basePrice": "99",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "ST"
+      }
+    ],
+    "isLimited": true,
+    "productId": "0918d9ba-968d-4e3c-987e-b51c2cdec1d7",
+    "slug": "founding-season-trading-cards",
+    "variants": [
+      {
+        "sku": "BPL-LE-07-PR-ST-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "99",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Founding Season Yearbook",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "07",
+    "typeCode": "PR",
+    "basePrice": "199",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "ST"
+      }
+    ],
+    "isLimited": true,
+    "productId": "904ef591-a47b-46c4-844c-3a6a72aed12d",
+    "slug": "founding-season-yearbook",
+    "variants": [
+      {
+        "sku": "BPL-LE-07-PR-ST-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "199",
+        "stockQuantity": 50
+      }
+    ]
+  },
+  {
+    "name": "Founders Numbered Print (Signed)",
+    "category": "limited-edition",
+    "categoryCode": "LE",
+    "dropCode": "07",
+    "typeCode": "PR",
+    "basePrice": "149",
+    "sizes": [
+      "OSFA"
+    ],
+    "colors": [
+      {
+        "name": "Standard",
+        "code": "ST"
+      }
+    ],
+    "isLimited": true,
+    "productId": "ed0d5632-17f4-4659-8f59-48a71a4bc97b",
+    "slug": "founders-numbered-print-signed",
+    "variants": [
+      {
+        "sku": "BPL-LE-07-PR-ST-OSFA",
+        "size": "OSFA",
+        "color": "Standard",
+        "price": "149",
+        "stockQuantity": 50
+      }
+    ]
+  }
+]
