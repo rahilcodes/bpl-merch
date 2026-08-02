@@ -45,6 +45,7 @@ function slugify(str: string) {
 export function NewProductForm({ teams }: { teams: Team[] }) {
   const router = useRouter();
   const [isLoading, setIsLoading] = useState(false);
+  const [slugTouched, setSlugTouched] = useState(false);
   const [form, setForm] = useState({
     name: '',
     slug: '',
@@ -66,7 +67,7 @@ export function NewProductForm({ teams }: { teams: Team[] }) {
   const [customImage, setCustomImage] = useState('');
 
   function handleNameChange(name: string) {
-    setForm(f => ({ ...f, name, slug: slugify(name) }));
+    setForm(f => ({ ...f, name, slug: slugTouched ? f.slug : slugify(name) }));
   }
 
   function handleCategoryChange(cat: string) {
@@ -140,13 +141,20 @@ export function NewProductForm({ teams }: { teams: Team[] }) {
             </div>
             <div className="space-y-1.5">
               <Label htmlFor="slug">URL Slug</Label>
-              <Input id="slug" value={form.slug} onChange={e => setForm(f => ({ ...f, slug: e.target.value }))} placeholder="bears-home-jersey" />
+              <Input id="slug" value={form.slug}
+                onChange={e => { setSlugTouched(true); setForm(f => ({ ...f, slug: e.target.value })); }}
+                placeholder="bears-home-jersey" />
             </div>
           </div>
 
           <div className="space-y-1.5">
             <Label htmlFor="description">Description</Label>
             <Textarea id="description" value={form.description} onChange={e => setForm(f => ({ ...f, description: e.target.value }))} rows={4} placeholder="Describe the product..." />
+          </div>
+
+          <div className="space-y-1.5">
+            <Label htmlFor="tags">Tags</Label>
+            <Input id="tags" value={form.tags} onChange={e => setForm(f => ({ ...f, tags: e.target.value }))} placeholder="Comma separated, e.g. jersey, season-1, home-kit" />
           </div>
         </CardContent>
       </Card>

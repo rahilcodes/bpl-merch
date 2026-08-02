@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { getAllCoupons } from '@/lib/db/queries';
+import { ToggleActiveButton, DeleteButton } from '@/components/admin/row-actions';
 
 export const metadata: Metadata = { title: 'Coupons' };
 export const dynamic = 'force-dynamic';
@@ -51,6 +52,7 @@ export default async function AdminCouponsPage() {
                   <TableHead>Limit</TableHead>
                   <TableHead>Expires</TableHead>
                   <TableHead>Status</TableHead>
+                  <TableHead className="text-right">Actions</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -70,6 +72,12 @@ export default async function AdminCouponsPage() {
                       <Badge className={`text-[10px] ${coupon.isActive ? 'bg-emerald-100 text-emerald-700' : 'bg-muted text-muted-foreground'}`}>
                         {coupon.isActive ? 'Active' : 'Inactive'}
                       </Badge>
+                    </TableCell>
+                    <TableCell className="text-right">
+                      <div className="flex items-center justify-end gap-1">
+                        <ToggleActiveButton endpoint={`/api/admin/coupons/${coupon.id}`} isActive={coupon.isActive} />
+                        <DeleteButton endpoint={`/api/admin/coupons/${coupon.id}`} label={coupon.code} />
+                      </div>
                     </TableCell>
                   </TableRow>
                 ))}

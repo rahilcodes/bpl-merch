@@ -1,45 +1,56 @@
 import { db } from '@/lib/db/client';
-import { orders, products, productImages, productVariants, users, preorderBatches, teams, collections, coupons, drops, dropProducts, waitlistEntries, categories } from '@/lib/db/schema';
+import { orders, products, productImages, productVariants, users, preorderBatches, teams, collections, coupons, drops, dropProducts, waitlistEntries, categories, banners, shippingRules, exportLogs } from '@/lib/db/schema';
 import { desc, sql, eq, count, sum, and, ilike, or, gte, lte, lt } from 'drizzle-orm';
+import { CATEGORIES } from '@/lib/data/catalog';
 
 // ─── Dashboard Metrics ─────────────────────────────────────────────────────
 
 export async function getDashboardMetrics() {
-  const [
-    revenueResult,
-    ordersResult,
-    preordersResult,
-    customersResult,
-  ] = await Promise.all([
-    db.select({ total: sum(orders.total) }).from(orders),
-    db.select({ count: count() }).from(orders),
-    db.select({ count: count() }).from(orders).where(eq(orders.isPreorder, true)),
-    db.select({ count: count() }).from(users),
-  ]);
+  try {
+    const [
+      revenueResult,
+      ordersResult,
+      preordersResult,
+      customersResult,
+    ] = await Promise.all([
+      db.select({ total: sum(orders.total) }).from(orders),
+      db.select({ count: count() }).from(orders),
+      db.select({ count: count() }).from(orders).where(eq(orders.isPreorder, true)),
+      db.select({ count: count() }).from(users).where(eq(users.role, 'customer')),
+    ]);
 
-  return {
-    totalRevenue: parseFloat(revenueResult[0]?.total ?? '0'),
-    totalOrders: ordersResult[0]?.count ?? 0,
-    preOrders: preordersResult[0]?.count ?? 0,
-    customers: customersResult[0]?.count ?? 0,
-  };
+    return {
+      totalRevenue: parseFloat(revenueResult[0]?.total ?? '0'),
+      totalOrders: ordersResult[0]?.count ?? 0,
+      preOrders: preordersResult[0]?.count ?? 0,
+      customers: customersResult[0]?.count ?? 0,
+    };
+  } catch (error) {
+    console.error('Database connection error in getDashboardMetrics:', error);
+    return { totalRevenue: 0, totalOrders: 0, preOrders: 0, customers: 0 };
+  }
 }
 
 // ─── Recent Orders ──────────────────────────────────────────────────────────
 
 export async function getRecentOrders(limit = 5) {
-  return db
-    .select({
-      id: orders.id,
-      orderNumber: orders.orderNumber,
-      customerName: orders.customerName,
-      total: orders.total,
-      status: orders.status,
-      createdAt: orders.createdAt,
-    })
-    .from(orders)
-    .orderBy(desc(orders.createdAt))
-    .limit(limit);
+  try {
+    return await db
+      .select({
+        id: orders.id,
+        orderNumber: orders.orderNumber,
+        customerName: orders.customerName,
+        total: orders.total,
+        status: orders.status,
+        createdAt: orders.createdAt,
+      })
+      .from(orders)
+      .orderBy(desc(orders.createdAt))
+      .limit(limit);
+  } catch (error) {
+    console.error('Database connection error in getRecentOrders:', error);
+    return [];
+  }
 }
 
 // ─── Active Batches ─────────────────────────────────────────────────────────
@@ -80,6 +91,54 @@ export async function getAllBatches() {
     .from(preorderBatches)
     .leftJoin(teams, eq(preorderBatches.teamId, teams.id))
     .orderBy(desc(preorderBatches.createdAt));
+}
+
+// ─── Single Batch ───────────────────────────────────────────────────────────
+
+export async function getBatchById(batchId: string) {
+  const [batch] = await db
+    .select({
+      id: preorderBatches.id,
+      name: preorderBatches.name,
+      description: preorderBatches.description,
+      status: preorderBatches.status,
+      totalOrders: preorderBatches.totalOrders,
+      totalUnits: preorderBatches.totalUnits,
+      totalRevenue: preorderBatches.totalRevenue,
+      openDate: preorderBatches.openDate,
+      closeDate: preorderBatches.closeDate,
+      estimatedProductionDate: preorderBatches.estimatedProductionDate,
+      estimatedShipDate: preorderBatches.estimatedShipDate,
+      actualShipDate: preorderBatches.actualShipDate,
+      notes: preorderBatches.notes,
+      productionNotes: preorderBatches.productionNotes,
+      teamName: teams.name,
+      productName: products.name,
+      createdAt: preorderBatches.createdAt,
+    })
+    .from(preorderBatches)
+    .leftJoin(teams, eq(preorderBatches.teamId, teams.id))
+    .leftJoin(products, eq(preorderBatches.productId, products.id))
+    .where(eq(preorderBatches.id, batchId))
+    .limit(1);
+  return batch ?? null;
+}
+
+export async function getOrdersByBatch(batchId: string) {
+  return db
+    .select({
+      id: orders.id,
+      orderNumber: orders.orderNumber,
+      customerName: orders.customerName,
+      customerEmail: orders.customerEmail,
+      total: orders.total,
+      status: orders.status,
+      paymentStatus: orders.paymentStatus,
+      createdAt: orders.createdAt,
+    })
+    .from(orders)
+    .where(eq(orders.batchId, batchId))
+    .orderBy(desc(orders.createdAt));
 }
 
 // ─── All Orders ─────────────────────────────────────────────────────────────
@@ -169,130 +228,156 @@ export async function getAllProducts(search?: string) {
 // ─── Storefront Products ────────────────────────────────────────────────────
 
 export async function getStorefrontProducts() {
-  const allProducts = await db
-    .select({
-      id: products.id,
-      name: products.name,
-      slug: products.slug,
-      category: categories.slug,
-      categoryLabel: categories.name,
-      basePrice: products.basePrice,
-      compareAtPrice: products.compareAtPrice,
-      status: products.status,
-      isPreorder: products.isPreorder,
-      isFeatured: products.isFeatured,
-      isLimitedEdition: products.isLimitedEdition,
-      estimatedShipDate: products.estimatedShipDate,
-      description: products.description,
-      teamName: teams.name,
-      teamSlug: teams.slug,
-    })
-    .from(products)
-    .leftJoin(teams, eq(products.teamId, teams.id))
-    .leftJoin(categories, eq(products.categoryId, categories.id))
-    .where(sql`${products.status} IN ('active', 'preorder')`)
-    .orderBy(desc(products.createdAt));
+  try {
+    const allProducts = await db
+      .select({
+        id: products.id,
+        name: products.name,
+        slug: products.slug,
+        category: categories.slug,
+        categoryLabel: categories.name,
+        basePrice: products.basePrice,
+        compareAtPrice: products.compareAtPrice,
+        status: products.status,
+        isPreorder: products.isPreorder,
+        isFeatured: products.isFeatured,
+        isLimitedEdition: products.isLimitedEdition,
+        estimatedShipDate: products.estimatedShipDate,
+        description: products.description,
+        teamName: teams.name,
+        teamSlug: teams.slug,
+      })
+      .from(products)
+      .leftJoin(teams, eq(products.teamId, teams.id))
+      .leftJoin(categories, eq(products.categoryId, categories.id))
+      .where(sql`${products.status} IN ('active', 'preorder')`)
+      .orderBy(desc(products.createdAt));
 
-  // Fetch images
-  const allImages = await db.select().from(productImages).orderBy(productImages.sortOrder);
-  // Fetch variants (for sizes)
-  const allVariants = await db.select().from(productVariants).where(eq(productVariants.isAvailable, true)).orderBy(productVariants.sortOrder);
+    // Fetch images
+    const allImages = await db.select().from(productImages).orderBy(productImages.sortOrder);
+    // Fetch variants (for sizes)
+    const allVariants = await db.select().from(productVariants).where(eq(productVariants.isAvailable, true)).orderBy(productVariants.sortOrder);
 
-  // Group images and sizes by product id
-  const imagesByProduct = allImages.reduce((acc, img) => {
-    if (!acc[img.productId]) acc[img.productId] = [];
-    const isVideo = img.url.toLowerCase().endsWith('.mp4');
-    acc[img.productId].push({
-      type: isVideo ? 'video' : 'image',
-      src: img.url,
-      alt: img.altText || undefined,
-    });
-    return acc;
-  }, {} as Record<string, any[]>);
+    // Group images and sizes by product id
+    const imagesByProduct = allImages.reduce((acc, img) => {
+      if (!acc[img.productId]) acc[img.productId] = [];
+      const isVideo = img.url.toLowerCase().endsWith('.mp4');
+      acc[img.productId].push({
+        type: isVideo ? 'video' : 'image',
+        src: img.url,
+        alt: img.altText || undefined,
+      });
+      return acc;
+    }, {} as Record<string, any[]>);
 
-  const sizesByProduct = allVariants.reduce((acc, variant) => {
-    if (variant.size) {
-      if (!acc[variant.productId]) acc[variant.productId] = [];
-      if (!acc[variant.productId].includes(variant.size)) {
-        acc[variant.productId].push(variant.size);
+    const sizesByProduct = allVariants.reduce((acc, variant) => {
+      if (variant.size) {
+        if (!acc[variant.productId]) acc[variant.productId] = [];
+        if (!acc[variant.productId].includes(variant.size)) {
+          acc[variant.productId].push(variant.size);
+        }
       }
-    }
-    return acc;
-  }, {} as Record<string, string[]>);
+      return acc;
+    }, {} as Record<string, string[]>);
 
-  return allProducts.map((p: any) => {
-    // Map to the shape expected by the storefront (similar to catalog.ts Product)
-    return {
-      id: p.id,
-      name: p.name,
-      slug: p.slug,
-      team: p.teamName || 'BPL League',
-      teamSlug: p.teamSlug || 'league',
-      category: p.category || 'jerseys',
-      categoryLabel: p.categoryLabel || 'Jerseys',
-      price: parseFloat(p.basePrice),
-      compareAtPrice: p.compareAtPrice ? parseFloat(p.compareAtPrice) : undefined,
-      status: p.status,
-      isPreorder: p.isPreorder,
-      estimatedShip: p.estimatedShipDate || undefined,
-      isFeatured: p.isFeatured,
-      isLimited: p.isLimitedEdition,
-      description: p.description || undefined,
-      sizes: sizesByProduct[p.id] || [],
-      media: imagesByProduct[p.id] || [],
-      // Stubs for currently unused visual properties required by ProductCard
-      bgColor: '#1a1a1a', 
-      colors: [],
-      colorLabel: 'Standard',
-      rating: 5.0,
-      reviewCount: p.isFeatured ? 42 : 12,
-    };
-  });
+    return allProducts.map((p: any) => {
+      return {
+        id: p.id,
+        name: p.name,
+        slug: p.slug,
+        team: p.teamName || 'BPL League',
+        teamSlug: p.teamSlug || 'league',
+        category: p.category || 'jerseys',
+        categoryLabel: p.categoryLabel || 'Jerseys',
+        price: parseFloat(p.basePrice),
+        compareAtPrice: p.compareAtPrice ? parseFloat(p.compareAtPrice) : undefined,
+        status: p.status,
+        isPreorder: p.isPreorder,
+        estimatedShip: p.estimatedShipDate || undefined,
+        isFeatured: p.isFeatured,
+        isLimited: p.isLimitedEdition,
+        description: p.description || undefined,
+        sizes: sizesByProduct[p.id] || [],
+        media: imagesByProduct[p.id] || [],
+        bgColor: '#1a1a1a', 
+        colors: [],
+        colorLabel: 'Standard',
+        rating: 5.0,
+        reviewCount: p.isFeatured ? 42 : 12,
+      };
+    });
+  } catch (error) {
+    console.error('Database connection error in getStorefrontProducts:', error);
+    return [];
+  }
 }
 
 // ─── All Customers ──────────────────────────────────────────────────────────
 
 export async function getAllCustomers(search?: string) {
-  const conditions = [sql`${users.role} = 'customer'`];
-  if (search) {
-    conditions.push(
-      or(
-        ilike(users.email, `%${search}%`),
-        ilike(users.fullName, `%${search}%`)
-      )!
-    );
+  try {
+    const conditions = [sql`${users.role} = 'customer'`];
+    if (search) {
+      conditions.push(
+        or(
+          ilike(users.email, `%${search}%`),
+          ilike(users.fullName, `%${search}%`)
+        )!
+      );
+    }
+    return await db
+      .select({
+        id: users.id,
+        email: users.email,
+        fullName: users.fullName,
+        role: users.role,
+        isActive: users.isActive,
+        createdAt: users.createdAt,
+      })
+      .from(users)
+      .where(and(...conditions))
+      .orderBy(desc(users.createdAt))
+      .limit(100);
+  } catch (error) {
+    console.error('Database connection error in getAllCustomers:', error);
+    return [];
   }
-  return db
-    .select({
-      id: users.id,
-      email: users.email,
-      fullName: users.fullName,
-      role: users.role,
-      isActive: users.isActive,
-      createdAt: users.createdAt,
-    })
-    .from(users)
-    .where(and(...conditions))
-    .orderBy(desc(users.createdAt))
-    .limit(100);
 }
 
 // ─── All Teams ──────────────────────────────────────────────────────────────
 
 export async function getAllTeams() {
-  return db
-    .select()
-    .from(teams)
-    .orderBy(teams.sortOrder, teams.name);
+  try {
+    return await db
+      .select()
+      .from(teams)
+      .orderBy(teams.sortOrder, teams.name);
+  } catch (error) {
+    console.error('Database connection error in getAllTeams:', error);
+    return [];
+  }
 }
 
 // ─── All Categories ─────────────────────────────────────────────────────────
 
 export async function getAllCategories() {
-  return db
-    .select()
-    .from(categories)
-    .orderBy(categories.sortOrder, categories.name);
+  try {
+    return await db
+      .select()
+      .from(categories)
+      .orderBy(categories.sortOrder, categories.name);
+  } catch (error) {
+    console.error('Database connection error in getAllCategories:', error);
+    return CATEGORIES.map((c, i) => ({
+      id: c.slug,
+      name: c.label,
+      slug: c.slug,
+      description: c.description,
+      sortOrder: i,
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    }));
+  }
 }
 
 // ─── All Collections ────────────────────────────────────────────────────────
@@ -320,6 +405,43 @@ export async function getAllCoupons() {
     .select()
     .from(coupons)
     .orderBy(desc(coupons.createdAt));
+}
+
+// ─── Banners ────────────────────────────────────────────────────────────────
+
+export async function getAllBanners() {
+  return db
+    .select()
+    .from(banners)
+    .orderBy(banners.sortOrder, desc(banners.createdAt));
+}
+
+// ─── Shipping Rules ─────────────────────────────────────────────────────────
+
+export async function getAllShippingRules() {
+  return db
+    .select()
+    .from(shippingRules)
+    .orderBy(shippingRules.sortOrder, shippingRules.name);
+}
+
+// ─── Export Logs ────────────────────────────────────────────────────────────
+
+export async function getAllExportLogs() {
+  return db
+    .select({
+      id: exportLogs.id,
+      fileName: exportLogs.fileName,
+      rowCount: exportLogs.rowCount,
+      exportType: exportLogs.exportType,
+      createdAt: exportLogs.createdAt,
+      batchId: exportLogs.batchId,
+      batchName: preorderBatches.name,
+    })
+    .from(exportLogs)
+    .leftJoin(preorderBatches, eq(exportLogs.batchId, preorderBatches.id))
+    .orderBy(desc(exportLogs.createdAt))
+    .limit(100);
 }
 
 // ─── Drops ────────────────────────────────────────────────────────────────────

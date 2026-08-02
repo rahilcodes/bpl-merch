@@ -1,7 +1,7 @@
 import { type NextRequest, NextResponse } from 'next/server';
 import { createSupabaseServerClient } from '@/lib/supabase/server';
 import { db } from '@/lib/db/client';
-import { orders, orderItems, preorderBatches, exportLogs } from '@/lib/db/schema';
+import { orders, orderItems, preorderBatches, exportLogs, users } from '@/lib/db/schema';
 import { eq, and } from 'drizzle-orm';
 
 export const dynamic = 'force-dynamic';
@@ -103,10 +103,16 @@ export async function GET(request: NextRequest) {
     const date = new Date().toISOString().split('T')[0];
     const fileName = `bpl-batch-${batchName.replace(/[^a-z0-9]/gi, '-').toLowerCase()}-${date}.csv`;
 
-    // Log the export
+    // Log the export (exportedBy references the local users table, not the Supabase auth id)
+    const [localUser] = await db
+      .select({ id: users.id })
+      .from(users)
+      .where(eq(users.supabaseId, user.id))
+      .limit(1);
+
     await db.insert(exportLogs).values({
       batchId,
-      exportedBy: user.id,
+      exportedBy: localUser?.id ?? null,
       fileName,
       rowCount,
       exportType: 'batch_orders',

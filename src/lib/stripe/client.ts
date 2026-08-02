@@ -1,6 +1,8 @@
 import Stripe from 'stripe';
 
-export const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
+// Fall back to a placeholder so builds/environments without the key don't crash
+// at module load — API calls will still fail loudly if the real key is missing.
+export const stripe = new Stripe(process.env.STRIPE_SECRET_KEY || 'sk_test_placeholder', {
   apiVersion: '2026-04-22.dahlia',
   typescript: true,
 });

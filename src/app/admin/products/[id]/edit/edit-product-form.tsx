@@ -50,11 +50,15 @@ export function EditProductForm({
   teams,
   existingSizes,
   existingImages = [],
+  currentCategory = 'jerseys',
+  existingTags = [],
 }: {
   product: ProductRow;
   teams: Team[];
   existingSizes: string[];
   existingImages?: string[];
+  currentCategory?: string;
+  existingTags?: string[];
 }) {
   const router = useRouter();
   const [isLoading, setIsLoading] = useState(false);
@@ -71,7 +75,9 @@ export function EditProductForm({
     isFeatured: product.isFeatured,
     isLimitedEdition: product.isLimitedEdition,
     estimatedShipDate: product.estimatedShipDate ?? '',
+    tags: existingTags.join(', '),
   });
+  const [category, setCategory] = useState(currentCategory);
   const [sizes, setSizes] = useState<string[]>(existingSizes.length > 0 ? existingSizes : ['S', 'M', 'L', 'XL']);
   const [customSize, setCustomSize] = useState('');
   const [images, setImages] = useState<string[]>(existingImages);
@@ -111,7 +117,7 @@ export function EditProductForm({
       const res = await fetch(`/api/admin/products/${product.id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, sizes, images }),
+        body: JSON.stringify({ ...form, category, sizes, images }),
       });
 
       if (!res.ok) {
@@ -170,6 +176,11 @@ export function EditProductForm({
             <Textarea id="description" value={form.description}
               onChange={e => setForm(f => ({ ...f, description: e.target.value }))} rows={4} />
           </div>
+          <div className="space-y-1.5">
+            <Label htmlFor="tags">Tags</Label>
+            <Input id="tags" value={form.tags} onChange={e => setForm(f => ({ ...f, tags: e.target.value }))}
+              placeholder="Comma separated, e.g. jersey, season-1, home-kit" />
+          </div>
         </CardContent>
       </Card>
 
@@ -203,7 +214,8 @@ export function EditProductForm({
           </div>
           <div className="space-y-1.5">
             <Label>Category</Label>
-            <select className="w-full h-10 px-3 rounded-md border border-input bg-background text-sm">
+            <select value={category} onChange={e => setCategory(e.target.value)}
+              className="w-full h-10 px-3 rounded-md border border-input bg-background text-sm">
               {CATEGORIES.map(c => <option key={c.value} value={c.value}>{c.label}</option>)}
             </select>
           </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import {
   TrendingUp,
   ShoppingCart,
@@ -114,9 +115,9 @@ export default async function AdminDashboardPage() {
                 <Factory className="w-4 h-4 text-muted-foreground" />
                 <CardTitle className="text-base font-semibold">Active Production Batches</CardTitle>
               </div>
-              <a href="/admin/batches" className="text-xs text-primary hover:underline font-medium">
+              <Link href="/admin/batches" className="text-xs text-primary hover:underline font-medium">
                 View All
-              </a>
+              </Link>
             </CardHeader>
             <CardContent className="space-y-4">
               {activeBatches.length === 0 ? (
@@ -160,9 +161,9 @@ export default async function AdminDashboardPage() {
                 <ShoppingCart className="w-4 h-4 text-muted-foreground" />
                 <CardTitle className="text-base font-semibold">Recent Orders</CardTitle>
               </div>
-              <a href="/admin/orders" className="text-xs text-primary hover:underline font-medium">
+              <Link href="/admin/orders" className="text-xs text-primary hover:underline font-medium">
                 View All
-              </a>
+              </Link>
             </CardHeader>
             <CardContent className="space-y-3">
               {recentOrders.length === 0 ? (

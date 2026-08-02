@@ -5,12 +5,13 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { getAllDrops } from '@/lib/db/queries';
 
-export const metadata: Metadata = { title: 'Drops Management — BPL Admin' };
+export const metadata: Metadata = { title: 'Drops' };
+export const dynamic = 'force-dynamic';
 
 const STATUS_STYLE: Record<string, string> = {
-  scheduled: 'bg-blue-500/10 text-blue-400 border-blue-500/20',
-  live:      'bg-green-500/10 text-green-400 border-green-500/20',
-  sold_out:  'bg-red-500/10 text-red-400 border-red-500/20',
+  scheduled: 'bg-blue-100 text-blue-700 border-blue-200',
+  live:      'bg-emerald-100 text-emerald-700 border-emerald-200',
+  sold_out:  'bg-red-100 text-red-700 border-red-200',
   ended:     'bg-muted text-muted-foreground border-border',
 };
 
@@ -36,8 +37,8 @@ export default async function AdminDropsPage() {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-3xl font-bold text-foreground">Drops Management</h1>
-          <p className="text-muted-foreground mt-1">Manage limited-time exclusive drop releases</p>
+          <h1 className="text-2xl font-bold text-foreground">Drops</h1>
+          <p className="text-muted-foreground text-sm mt-1">Manage limited-time exclusive drop releases</p>
         </div>
         <Button className="gap-2" disabled title="Drop creation UI coming soon">
           <PlusCircle className="w-4 h-4" /> Create Drop
@@ -47,9 +48,9 @@ export default async function AdminDropsPage() {
       {/* Stats */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {[
-          { label: 'Live Now',  value: stats.live,     Icon: Zap,          color: 'text-green-400' },
-          { label: 'Upcoming',  value: stats.upcoming, Icon: Clock,        color: 'text-blue-400' },
-          { label: 'Sold Out',  value: stats.soldOut,  Icon: Users,        color: 'text-amber-400' },
+          { label: 'Live Now',  value: stats.live,     Icon: Zap,          color: 'text-emerald-600' },
+          { label: 'Upcoming',  value: stats.upcoming, Icon: Clock,        color: 'text-blue-600' },
+          { label: 'Sold Out',  value: stats.soldOut,  Icon: Users,        color: 'text-amber-600' },
           { label: 'Ended',     value: stats.ended,    Icon: CheckCircle2, color: 'text-muted-foreground' },
         ].map(({ label, value, Icon, color }) => (
           <div key={label} className="rounded-2xl border border-border bg-card p-5 flex items-center gap-4">
@@ -104,7 +105,7 @@ export default async function AdminDropsPage() {
 
                       <td className="px-5 py-4">
                         <Badge className={`border text-[10px] font-bold uppercase tracking-wider ${STATUS_STYLE[drop.computedStatus]}`}>
-                          {drop.computedStatus === 'live' && <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse mr-1.5" />}
+                          {drop.computedStatus === 'live' && <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse mr-1.5" />}
                           {STATUS_LABEL[drop.computedStatus]}
                         </Badge>
                       </td>
@@ -141,7 +142,7 @@ export default async function AdminDropsPage() {
 
                       <td className="px-5 py-4">
                         {drop.isMemberEarlyAccess ? (
-                          <span className="inline-flex items-center gap-1 text-amber-400 text-xs font-medium">
+                          <span className="inline-flex items-center gap-1 text-amber-600 text-xs font-medium">
                             <Lock className="w-3 h-3" /> {drop.memberEarlyAccessHours}h early
                           </span>
                         ) : (
